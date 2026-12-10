@@ -1,0 +1,6 @@
+{
+  "name": "PDH Project Intelligence",
+  "description": "Plataforma interactiva de inteligencia, monitoreo, evaluación y pruebas de estrés para el proyecto 'El bordado se copia. El ingreso no regresa.' (2026–2028, Istmo de Tehuantepec, Oaxaca).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
