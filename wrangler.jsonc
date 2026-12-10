@@ -11,7 +11,7 @@
     {
       "binding": "DB",
       "database_name": "pdh_intelligence_db",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "d2e2ca46-4f0e-4871-bf56-cea68066c2ac",
       "migrations_dir": "migrations"
     }
   ],
